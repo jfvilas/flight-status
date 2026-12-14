@@ -15,8 +15,7 @@ https://raw.githubusercontent.com/jfvilas/kwirth/master/manifest.json
 
 Then install **Flight Status Provider** from the provider manager (Kwirth needs a restart to load a new
 provider) and configure it from its gear icon. The OpenSky, AviationStack and AeroAPI credentials are
-your own. Source code: [github.com/jfvilas/kwirth](https://github.com/jfvilas/kwirth) (folder
-`providers/flight-status`).
+your own. Source code: [github.com/jfvilas/flight-status](https://github.com/jfvilas/flight-status).
 
 ## What it is
 
